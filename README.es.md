@@ -16,7 +16,7 @@ con proveedor de imagen y de video seleccionables mediante parámetros.
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-videoanima-skill/guia/es/**
 
 ```bash
 python3 rodar.py exemplo --so-decupagem          # valida el ritmo + el costo, no gasta

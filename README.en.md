@@ -11,7 +11,7 @@ with image and video providers selectable via parameters.
 
 ## 📖 User Guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-videoanima-skill/guia/en/**
 
 ```bash
 python3 rodar.py exemplo --so-decupagem          # validates pacing + cost, does not spend
