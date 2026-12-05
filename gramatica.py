@@ -1,4 +1,4 @@
-"""Gramatica cARCKHÉtografica destilada de doc/analise-estilo-fbvideo.md.
+"""Gramatica cinematografica destilada de doc/analise-estilo-fbvideo.md.
 
 O documento e a decupagem plano-a-plano de um video que funcionou. O que transfere
 NAO e a forma daquele anuncio (apresentador, card de workshop, "clique em saiba mais"),
@@ -97,12 +97,12 @@ RITMO = {
 # Look e por BLOCO, nao por plano — e o que da unidade a sequencia.
 LOOKS = {
     'sertao-golden-hour': ('warm orange and amber palette, low golden-hour sun, high contrast, '
-                           'dusty haze, cARCKHÉtic film grain'),
+                           'dusty haze, cinematic film grain'),
     'intimista-estudio':  ('soft key light with cool blue rim from behind, dark low-noise '
                            'background, shallow depth of field'),
     'showcase-saturado':  ('high saturation, punchy modern 3D animation look, crisp rim light'),
     'noturno-frio':       ('cool blue night palette, moonlight key, deep shadows, soft mist'),
-    'neutro-cARCKHÉ':      ('naturalistic cARCKHÉtic color, soft key light, restrained saturation'),
+    'neutro-cinema':      ('naturalistic cinematic color, soft key light, restrained saturation'),
 }
 
 

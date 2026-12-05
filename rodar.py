@@ -171,7 +171,7 @@ def main():
     ficha = lambda x: (x.get('imutavel') or x.get('prompt') or '').strip()
     person = {p['id']: ficha(p) for p in elenco}
     person.update({amb['id']: ficha(amb) for amb in ambientes})
-    look_pad = S.get('look', {}).get('global', 'neutro-cARCKHÉ')
+    look_pad = S.get('look', {}).get('global', 'neutro-cinema')
     # LOOK POR BLOCO: o look global dizia literalmente "daylight" e os 50 planos
     # herdavam — a busca do fim de tarde e a chegada noturna saiam com luz de meio-dia.
     # `blocos: [{planos: [1, 8], look: "..."}]` pinta a faixa; o plano ainda pode ter
@@ -391,7 +391,7 @@ def main():
     os.makedirs(f'{D}/audio', exist_ok=True)
     trilha = (S.get('audio', {}) or {}).get('trilha') or ''
     if trilha and not os.path.exists(trilha):
-        # texto que nao e caminho e CONSULTA: 'cARCKHÉtic tension' vira busca
+        # texto que nao e caminho e CONSULTA: 'cinematic tension' vira busca
         seg_total = sum(p['dur'] for p in planos)
         alvo = f'{D}/audio/trilha.wav'
         r = M.baixar_audio(trilha, alvo, tipo='musica', max_seg=max(60, seg_total * 2))

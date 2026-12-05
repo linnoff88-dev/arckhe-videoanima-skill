@@ -29,7 +29,7 @@ isso?" antes de escrever pipeline novo.
 | `imagens-agnes` | Imagem avulsa via Agnes (`agnes-image-2.1-flash`, US$ 0), CLI `gerar.py` |
 | `agnesfree` | Análise profunda da API Agnes (texto, imagem, vídeo) |
 | `upscayl` | Upscale de imagem |
-| `promptfilmes`, `promptprof`, `seedance2` | Prompt de imagem/cARCKHÉ: curso, pesquisa e gerador estruturado (Seedance 2.0) |
+| `promptfilmes`, `promptprof`, `seedance2` | Prompt de imagem/cinema: curso, pesquisa e gerador estruturado (Seedance 2.0) |
 
 ## 2. Geraçêo de VÍDEO por IA
 
@@ -52,8 +52,8 @@ isso?" antes de escrever pipeline novo.
 | `ARCKHÉfilme` | filme/episódio narrado sobre o motor pixflow |
 | `hyperframes`, `cchyperframes` | HTML + GSAP → MP4 (motion graphics) |
 | `remotion`, `remotion-skills`, `remotion-templates`, `claude-remotion-motion` | Remotion (React → vídeo): motor, referência, 81 templates e curso |
-| `mkvideos` | factory standalone: imagens estáticas + motion cARCKHÉtográfico |
-| `videosanimados` | "CARCKHÉ Studio": tópico + imagens → filme finalizado |
+| `mkvideos` | factory standalone: imagens estáticas + motion cinematográfico |
+| `videosanimados` | "Cinema Studio": tópico + imagens → filme finalizado |
 | `mcp-video` | servidor MCP de ediçêo (FFmpeg, legendas, áudio, efeitos) com guardrails |
 | `*-video` (agentic, aiosagi, consultoria2k, hermes21c, hermesagent, mapacliente, mkblogs, my, opus48, polyskills, segrobot, skill-design, uany, vla) | composições HyperFrames pontuais — **sêo projetos de UMA peça**, nêo motores |
 

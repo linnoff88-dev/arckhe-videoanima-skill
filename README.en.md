@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Story → **cARCKHÉtic shot breakdown** → images → clips → narrated vertical film,
+Story → **cinematic shot breakdown** → images → clips → narrated vertical film,
 with image and video providers selectable via parameters.
 
 > ⚠️ **Under adjustment — not a stable release.** The pipeline runs end to end, but it is in an open correction cycle based on the films it has produced. The first cut came out poorly (static scenes, inconsistent character, choppy narration); what was measured and what has already changed as a result are documented in

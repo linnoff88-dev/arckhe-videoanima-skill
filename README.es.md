@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Historia → **desglose cARCKHÉtográfico** → imágenes → clips → película vertical narrada,
+Historia → **desglose cinematográfico** → imágenes → clips → película vertical narrada,
 con proveedor de imagen y de video seleccionables mediante parámetros.
 
 > ⚠️ **En ajustes — no es una versión estable.** El pipeline se ejecuta de principio a fin, pero está en un

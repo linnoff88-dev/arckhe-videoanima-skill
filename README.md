@@ -4,7 +4,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-História → **decupagem carckhetográfica** → imagens → clipes → filme vertical narrado,
+História → **decupagem cinematográfica** → imagens → clipes → filme vertical narrado,
 com provedor de imagem e de vídeo escolhíveis por parâmetro.
 
 > ⚠️ **Em ajuste — não é versão estável.** O pipeline roda ponta a ponta, mas está em
