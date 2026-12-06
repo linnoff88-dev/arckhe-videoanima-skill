@@ -1,4 +1,4 @@
-[![arckhe-videoanima-skill — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-videoanima-skill/)
+[![arckhe-videoanima-skill — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-videoanima-skill/guia/)
 
 # videoanima
 
